@@ -19,5 +19,5 @@
 <br/>
 
 <div align="center">
-  <img src="./assets/footer-v4.svg" alt="V1 -> V2: Que funcione es el comienzo. Queda una versión más limpia." width="100%" />
+  <a href="https://github.com/F0DereckA?tab=repositories"><img src="./assets/footer-v5.svg" alt="Cómo itero: 1 Probar en real, 2 Medir y corregir, 3 Dejarlo limpio." width="100%" /></a>
 </div>

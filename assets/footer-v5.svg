@@ -1,0 +1,76 @@
+<svg width="840" height="132" viewBox="0 0 840 132" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cómo itero: 1 Probar en real, 2 Medir y corregir, 3 Dejarlo limpio">
+  <style>
+    @keyframes fFlow { 0% { stroke-dashoffset: 400; } 100% { stroke-dashoffset: 0; } }
+    @keyframes fNode1 { 0%, 100% { opacity: 0.45; } 25% { opacity: 1; } }
+    @keyframes fNode2 { 0%, 100% { opacity: 0.45; } 55% { opacity: 1; } }
+    @keyframes fNode3 { 0%, 100% { opacity: 0.45; } 85% { opacity: 1; } }
+    .f-flow { stroke-dasharray: 85 315; animation: fFlow 3.4s linear infinite; }
+    .fn-1 { animation: fNode1 3.4s ease-in-out infinite; }
+    .fn-2 { animation: fNode2 3.4s ease-in-out infinite; }
+    .fn-3 { animation: fNode3 3.4s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .f-flow, .fn-1, .fn-2, .fn-3 { animation: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="footCut"><polygon points="0,0 840,0 840,118 826,132 14,132 0,118"/></clipPath>
+    <linearGradient id="crimsonLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6E0E20"/>
+      <stop offset="100%" stop-color="#2B060E"/>
+    </linearGradient>
+    <filter id="fGlow" x="-40%" y="-60%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="2.8" result="b1"/>
+      <feGaussianBlur stdDeviation="6" result="b2"/>
+      <feMerge><feMergeNode in="b2"/><feMergeNode in="b1"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#footCut)">
+    <rect width="840" height="132" fill="#0B0C10"/>
+    <!-- Bloque carmesí izquierdo -->
+    <polygon points="0,0 322,0 296,132 0,132" fill="url(#crimsonLeft)"/>
+    <line x1="322" y1="0" x2="296" y2="132" stroke="#FF1E42" stroke-width="2"/>
+  </g>
+
+  <polygon points="0.75,0.75 839.25,0.75 839.25,118 826,131.25 14,131.25 0.75,118" fill="none" stroke="#2D2E38" stroke-width="1.5"/>
+
+  <!-- Texto izquierdo claro y sin metáforas raras -->
+  <text x="26" y="38" fill="#FFB3B2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">CÓMO ITERO</text>
+  <text x="26" y="70" fill="#F5F0E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700">Del prototipo al sistema</text>
+  <text x="26" y="96" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">Sin pasos de relleno.</text>
+
+  <!-- Línea de flujo 1 -> 2 -> 3 -->
+  <line x1="398" y1="44" x2="754" y2="44" stroke="#3B101C" stroke-width="2.5"/>
+  <line x1="398" y1="44" x2="754" y2="44" stroke="#00E3FD" stroke-width="2.5" stroke-linecap="round" filter="url(#fGlow)" class="f-flow"/>
+
+  <!-- Flechas direccionales entre nodos -->
+  <polygon points="484,39 494,44 484,49" fill="#FF1E42"/>
+  <polygon points="662,39 672,44 662,49" fill="#00E3FD"/>
+
+  <!-- Paso 01 -->
+  <g transform="translate(398, 44)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#FF1E42" stroke-width="1.5" filter="url(#fGlow)" class="fn-1"/>
+    <circle cx="0" cy="0" r="14" fill="#18080D" stroke="#FF1E42" stroke-width="1.8"/>
+    <text x="0" y="4" text-anchor="middle" fill="#F5F0E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">01</text>
+    <text x="0" y="38" text-anchor="middle" fill="#F5F0E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Probar en real</text>
+    <text x="0" y="57" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">código y hardware</text>
+  </g>
+
+  <!-- Paso 02 -->
+  <g transform="translate(576, 44)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#00E3FD" stroke-width="1.5" filter="url(#fGlow)" class="fn-2"/>
+    <circle cx="0" cy="0" r="14" fill="#09181F" stroke="#00E3FD" stroke-width="1.8"/>
+    <text x="0" y="4" text-anchor="middle" fill="#F5F0E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">02</text>
+    <text x="0" y="38" text-anchor="middle" fill="#F5F0E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Medir y corregir</text>
+    <text x="0" y="57" text-anchor="middle" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">latencia y fallos</text>
+  </g>
+
+  <!-- Paso 03 -->
+  <g transform="translate(754, 44)">
+    <circle cx="0" cy="0" r="18" fill="none" stroke="#00E3FD" stroke-width="1.5" filter="url(#fGlow)" class="fn-3"/>
+    <circle cx="0" cy="0" r="14" fill="#0D1117" stroke="#F5F0E7" stroke-width="1.8"/>
+    <text x="0" y="4" text-anchor="middle" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">03</text>
+    <text x="0" y="38" text-anchor="middle" fill="#00E3FD" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700">Dejarlo limpio</text>
+    <text x="0" y="57" text-anchor="middle" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">listo para usar</text>
+  </g>
+</svg>
