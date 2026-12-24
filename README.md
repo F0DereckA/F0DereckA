@@ -1,41 +1,41 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Dereck (@F0DereckA) - Backend, Android & IoT Systems Builder" width="100%" />
+  <img src="./assets/header.svg" alt="Dereck (@F0DereckA)" width="100%" />
 </div>
 
 <br/>
 
-**EN** — Software & systems builder focused on reliable transactional backends, Android + IoT hardware integration, and security by design (`RBAC`, salted KDFs, zero hardcoded secrets, and automated regression testing).  
-**ES** — Desarrollador enfocado en sistemas transaccionales confiables, integración Android + IoT, seguridad aplicada (`RBAC`, hashing robusto, cero credenciales en código) y arquitectura práctica *offline-first* sin sobreingeniería.
+Hago sistemas pensados para el **mundo real**, no para quedar bonitos en una presentación: backends con control de permisos y errores reales, apps Android que siguen funcionando sin señal y proyectos conectados a hardware.
+
+No me gusta inflar proyectos con funciones ni dependencias que nadie pidió. Prefiero construir algo concreto, seguro desde la base y probarlo bien antes de darlo por listo.
 
 ---
 
-### Featured Projects / Proyectos Destacados
+### Proyectos
 
-| Project / Proyecto | Stack | Focus / Enfoque |
+| Repositorio | Qué hace | Stack |
 | :--- | :--- | :--- |
-| [**`safari-pilar`**](https://github.com/F0DereckA/safari-pilar) | `Python` · `Django` · `SQLite / PostgreSQL` · `Bootstrap 5` | Modular Restaurant POS & Real-Time Kitchen Display System (KDS) with 5-role `RBAC`, `28` explicit models, QR vouchers, DTE XML inspection, Excel/Word exports, and **`131` automated tests**. |
-| [**`proyecto-basurero-iot`**](https://github.com/F0DereckA/proyecto-basurero-iot) | `Kotlin` · `Android` · `ESP32 (C++)` · `Firebase RTDB` | End-to-end smart IoT monitoring system linking embedded ESP32 firmware with a native Android client and decoupled credential templates. |
-| **Adaptive Mobile English App** *(In progress / En desarrollo)* | `Android` · `Offline-First` | Native adaptive learning companion designed for offline voice practice, weakness/strength tracking, and interactive drills. |
+| [**`safari-pilar`**](https://github.com/F0DereckA/safari-pilar) | Sistema de ventas POS y pantallas en vivo para cocina/barra (`KDS`), 5 roles con control de acceso, tickets QR/DTE, reportes Excel/Word y `131` pruebas automatizadas. | `Python` · `Django` · `SQLite / PostgreSQL` |
+| [**`proyecto-basurero-iot`**](https://github.com/F0DereckA/proyecto-basurero-iot) | App Android conectada a microcontrolador `ESP32` y base en tiempo real `Firebase`, manteniendo las credenciales separadas del repositorio. | `Kotlin` · `Android` · `ESP32` · `Firebase` |
+| **App de inglés para Android** *(en desarrollo)* | Proyecto propio pensado para practicar todos los días sin depender de internet ni métricas vacías. | `Android` · `Offline-First` |
 
 ---
 
-### Engineering Principles / Principios de Ingeniería
+### Cómo trabajo
 
-- **Scope Lockdown & YAGNI:** Build the exact core that solves the problem cleanly — zero speculative bloat or dead UI.
-- **Security by Design:** Strict role isolation (`RBAC`), zero plaintext credentials, salted KDF password hashing (`PBKDF2` / `Argon2id`), and input/boundary validation.
-- **Empirical Verification:** Modular automated test suites over empty mocks, static secret scanning, and clean repository hygiene.
+- **Primero entender, después programar:** si algo no resuelve un problema concreto o complica de más, se queda fuera.
+- **Seguridad sin atajos:** nada de contraseñas en texto plano ni claves subidas al repo; cada rol hace solo lo que le toca.
+- **Probar de verdad:** prefiero pruebas sobre los flujos críticos antes que asumir que *"debería funcionar"*.
 
 ---
 
-### Core Stack / Tecnologías
+### Herramientas principales
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black)
-![ESP32](https://img.shields.io/badge/ESP32_%2F_IoT-E7352C?style=flat-square&logo=espressif&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Bootstrap](https://img.shields.io/badge/Bootstrap_5-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-18181B?style=flat-square&logo=python&logoColor=FFFFFF&labelColor=B91C1C)
+![Django](https://img.shields.io/badge/Django-18181B?style=flat-square&logo=django&logoColor=FFFFFF&labelColor=B91C1C)
+![Kotlin](https://img.shields.io/badge/Kotlin-18181B?style=flat-square&logo=kotlin&logoColor=FFFFFF&labelColor=B91C1C)
+![Android](https://img.shields.io/badge/Android-18181B?style=flat-square&logo=android&logoColor=FFFFFF&labelColor=B91C1C)
+![ESP32](https://img.shields.io/badge/ESP32_%2F_IoT-18181B?style=flat-square&logo=espressif&logoColor=FFFFFF&labelColor=B91C1C)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-18181B?style=flat-square&logo=postgresql&logoColor=FFFFFF&labelColor=B91C1C)
+![SQLite](https://img.shields.io/badge/SQLite-18181B?style=flat-square&logo=sqlite&logoColor=FFFFFF&labelColor=B91C1C)
+![JavaScript](https://img.shields.io/badge/JavaScript-18181B?style=flat-square&logo=javascript&logoColor=FFFFFF&labelColor=B91C1C)
+![Git](https://img.shields.io/badge/Git-18181B?style=flat-square&logo=git&logoColor=FFFFFF&labelColor=B91C1C)
