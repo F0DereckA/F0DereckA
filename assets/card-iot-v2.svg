@@ -1,0 +1,66 @@
+<svg width="412" height="208" viewBox="0 0 412 208" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="proyecto-basurero-iot: Monitoreo en Android con ESP32 y Firebase">
+  <style>
+    @keyframes iotPingA { 0% { opacity: 0.95; transform: translateY(0px) scale(0.95); } 100% { opacity: 0; transform: translateY(24px) scale(1.12); } }
+    @keyframes iotPingB { 0% { opacity: 0.95; transform: translateY(0px) scale(0.95); } 100% { opacity: 0; transform: translateY(24px) scale(1.12); } }
+    @keyframes iotLevel { 0%, 100% { transform: scaleY(0.72); } 50% { transform: scaleY(1); } }
+    .iot-p1 { transform-box: fill-box; transform-origin: center; animation: iotPingA 2.2s ease-out infinite; }
+    .iot-p2 { transform-box: fill-box; transform-origin: center; animation: iotPingB 2.2s ease-out 1.1s infinite; }
+    .iot-lvl { transform-box: fill-box; transform-origin: bottom; animation: iotLevel 3.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .iot-p1, .iot-p2, .iot-lvl { animation: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="sp2Clip"><polygon points="0,0 396,0 412,16 412,208 0,208"/></clipPath>
+    <linearGradient id="sp2Metal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#220A12"/>
+      <stop offset="48%" stop-color="#14161D"/>
+      <stop offset="100%" stop-color="#0A0F14"/>
+    </linearGradient>
+    <linearGradient id="tankFluid" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF4764"/>
+      <stop offset="45%" stop-color="#FF1E42"/>
+      <stop offset="100%" stop-color="#6B0A1D"/>
+    </linearGradient>
+    <linearGradient id="sp2Glass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F5F0E7" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#F5F0E7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="sp2Glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#sp2Clip)">
+    <rect width="412" height="208" fill="url(#sp2Metal)"/>
+    <rect x="0" y="0" width="8" height="208" fill="#FF1E42" filter="url(#sp2Glow)"/>
+    <line x1="8" y1="1.2" x2="395" y2="1.2" stroke="#00E3FD" stroke-opacity="0.24" stroke-width="1"/>
+  </g>
+  <polygon points="0.75,0.75 396,0.75 411.25,16 411.25,207.25 0.75,207.25" fill="none" stroke="#2D2E38" stroke-width="1.5"/>
+
+  <text x="24" y="34" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">02 // ANDROID + IOT</text>
+  <text x="24" y="68" fill="#F5F0E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="700">proyecto-basurero-iot</text>
+  <text x="24" y="102" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    <tspan x="24" dy="0">Monitoreo en Android con sensor</tspan>
+    <tspan x="24" dy="19">ESP32 y Firebase en tiempo real.</tspan>
+  </text>
+
+  <circle cx="28" cy="176" r="3.5" fill="#00E3FD" filter="url(#sp2Glow)"/>
+  <text x="39" y="180" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Kotlin · ESP32 · Firebase</text>
+
+  <!-- Cámara de sensor físico con sonar -->
+  <g transform="translate(286, 38)">
+    <rect x="0" y="0" width="104" height="130" rx="7" fill="#07070B" stroke="#2F303D" stroke-width="1.4"/>
+    <rect x="28" y="10" width="48" height="14" rx="3" fill="#230A11" stroke="#FF1E42" stroke-width="1.2"/>
+    <circle cx="41" cy="17" r="3" fill="#00E3FD" filter="url(#sp2Glow)"/>
+    <circle cx="63" cy="17" r="3" fill="#00E3FD" filter="url(#sp2Glow)"/>
+
+    <path d="M 35,30 Q 52,38 69,30" fill="none" stroke="#00E3FD" stroke-width="1.8" stroke-linecap="round" filter="url(#sp2Glow)" class="iot-p1"/>
+    <path d="M 40,30 Q 52,36 64,30" fill="none" stroke="#00E3FD" stroke-width="1.5" stroke-linecap="round" filter="url(#sp2Glow)" class="iot-p2"/>
+
+    <path d="M 24,56 L 80,56 L 73,116 L 31,116 Z" fill="#0D0E15" stroke="#52525B" stroke-width="1.4"/>
+    <rect x="33" y="76" width="38" height="37" rx="2" fill="url(#tankFluid)" class="iot-lvl"/>
+    <polygon points="0,0 70,0 0,70" fill="url(#sp2Glass)"/>
+  </g>
+</svg>
