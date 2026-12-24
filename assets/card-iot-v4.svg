@@ -45,7 +45,6 @@
   <circle cx="28" cy="174" r="3.5" fill="#00E3FD" filter="url(#sp2Glow)"/>
   <text x="39" y="178" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Kotlin · ESP32 · Firebase</text>
 
-  <!-- Sensor ultrasónico -->
   <g transform="translate(286, 36)">
     <rect x="0" y="0" width="104" height="132" rx="7" fill="#07070B" stroke="#2F303D" stroke-width="1.4"/>
     <rect x="28" y="12" width="48" height="14" rx="3" fill="#260A12" stroke="#FF1E42" stroke-width="1.2"/>

@@ -23,13 +23,11 @@
     <line x1="356" y1="0" x2="328" y2="128" stroke="#FF1E42" stroke-width="1.8"/>
 
     <line x1="366" y1="64" x2="814" y2="64" stroke="#15232A" stroke-width="1"/>
-    <!-- Base roja en chispa izquierda y base cian suave estabilizada a la derecha -->
     <path d="M 368,64 L 386,36 L 404,90 L 422,30 L 440,92 L 458,40 L 476,82 L 494,48 L 514,64"
           fill="none" stroke="#FF1E42" stroke-width="2" stroke-opacity="0.5" stroke-linejoin="round"/>
     <path d="M 514,64 C 538,38 562,90 588,64 C 614,40 640,88 666,64 C 694,44 720,84 748,64 C 774,47 796,79 814,64"
           fill="none" stroke="#00E3FD" stroke-width="1.8" stroke-opacity="0.32" stroke-linejoin="round"/>
 
-    <!-- Pulso viajero único -->
     <path d="M 368,64 L 386,36 L 404,90 L 422,30 L 440,92 L 458,40 L 476,82 L 494,48 L 514,64 C 538,38 562,90 588,64 C 614,40 640,88 666,64 C 694,44 720,84 748,64 C 774,47 796,79 814,64"
           fill="none" stroke="#00E3FD" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" filter="url(#crtBloom)" class="osc-run"/>
   </g>

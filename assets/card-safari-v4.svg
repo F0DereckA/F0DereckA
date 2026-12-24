@@ -1,8 +1,8 @@
 <svg width="412" height="204" viewBox="0 0 412 204" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="safari-pilar: Sistema de ventas y cocina en Django">
   <style>
-    @keyframes kdsStepA { 0%, 30% { opacity: 1; } 36%, 100% { opacity: 0.3; } }
-    @keyframes kdsStepB { 0%, 30% { opacity: 0.3; } 36%, 66% { opacity: 1; } 72%, 100% { opacity: 0.3; } }
-    @keyframes kdsStepC { 0%, 66% { opacity: 0.3; } 72%, 95% { opacity: 1; } 100% { opacity: 0.3; } }
+    @keyframes kdsStepA { 0%, 30% { opacity: 1; } 36%, 100% { opacity: 0.58; } }
+    @keyframes kdsStepB { 0%, 30% { opacity: 0.58; } 36%, 66% { opacity: 1; } 72%, 100% { opacity: 0.58; } }
+    @keyframes kdsStepC { 0%, 66% { opacity: 0.58; } 72%, 95% { opacity: 1; } 100% { opacity: 0.58; } }
     .kds-1 { animation: kdsStepA 3.2s ease-in-out infinite; }
     .kds-2 { animation: kdsStepB 3.2s ease-in-out infinite; }
     .kds-3 { animation: kdsStepC 3.2s ease-in-out infinite; }
@@ -23,7 +23,6 @@
   </defs>
 
   <g clip-path="url(#sp1Clip)">
-    <!-- Izquierda obsidiana sólida para contraste perfecto; derecha carmesí estructural (~32%) -->
     <rect width="412" height="204" fill="#0E0F14"/>
     <polygon points="274,0 412,0 412,204 248,204" fill="url(#sp1Zone)"/>
     <line x1="274" y1="0" x2="248" y2="204" stroke="#FF1E42" stroke-width="1.6" stroke-opacity="0.7"/>
@@ -41,7 +40,6 @@
   <circle cx="28" cy="174" r="3.5" fill="#FF1E42" filter="url(#sp1Glow)"/>
   <text x="39" y="178" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Python · Django · SQL</text>
 
-  <!-- Mini pantalla POS/KDS -->
   <g transform="translate(284, 36)">
     <rect x="0" y="0" width="108" height="132" rx="7" fill="#07070B" stroke="#2F303D" stroke-width="1.4"/>
     <rect x="1" y="1" width="106" height="22" rx="6" fill="#13141B"/>

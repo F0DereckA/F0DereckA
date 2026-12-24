@@ -1,0 +1,48 @@
+<svg width="412" height="184" viewBox="0 0 412 184" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Capas de trabajo: Backend, Móvil y Hardware">
+  <style>
+    @keyframes mapFlow { 0% { stroke-dashoffset: 180; } 100% { stroke-dashoffset: 0; } }
+    .map-flow { stroke-dasharray: 36 144; animation: mapFlow 2.6s linear infinite; }
+    @media (prefers-reduced-motion: reduce) { .map-flow { animation: none; } }
+  </style>
+  <defs>
+    <clipPath id="stClip"><polygon points="0,0 396,0 412,16 412,184 0,184"/></clipPath>
+    <linearGradient id="stCrimson" x1="0" y1="0" x2="412" y2="184" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E0814"/>
+      <stop offset="60%" stop-color="#19080E"/>
+      <stop offset="100%" stop-color="#0D0E12"/>
+    </linearGradient>
+    <filter id="stGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#stClip)">
+    <rect width="412" height="184" fill="url(#stCrimson)"/>
+    <rect x="0" y="0" width="8" height="184" fill="#FF1E42" filter="url(#stGlow)"/>
+  </g>
+  <polygon points="0.75,0.75 396,0.75 411.25,16 411.25,183.25 0.75,183.25" fill="none" stroke="#2D2E38" stroke-width="1.5"/>
+
+  <text x="26" y="34" fill="#FFB3B2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">CAPAS QUE CONECTO</text>
+
+  <!-- 3 filas arquitectónicas limpias -->
+  <rect x="26" y="50" width="362" height="34" rx="5" fill="#0D0E14" stroke="#3D1A23" stroke-width="1.2"/>
+  <rect x="26" y="92" width="362" height="34" rx="5" fill="#0D0E14" stroke="#183640" stroke-width="1.2"/>
+  <rect x="26" y="134" width="362" height="34" rx="5" fill="#0D0E14" stroke="#2D2E38" stroke-width="1.2"/>
+
+  <!-- Bus vertical vivo conectando Backend -> Móvil -> Hardware -->
+  <line x1="44" y1="67" x2="44" y2="151" stroke="#3B101C" stroke-width="2"/>
+  <line x1="44" y1="67" x2="44" y2="151" stroke="#00E3FD" stroke-width="2" filter="url(#stGlow)" class="map-flow"/>
+
+  <circle cx="44" cy="67" r="4" fill="#FF1E42" filter="url(#stGlow)"/>
+  <text x="60" y="71" fill="#F5F0E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">BACKEND</text>
+  <text x="150" y="71" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Python · Django · SQL</text>
+
+  <circle cx="44" cy="109" r="4" fill="#00E3FD" filter="url(#stGlow)"/>
+  <text x="60" y="113" fill="#F5F0E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">MÓVIL</text>
+  <text x="150" y="113" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">Kotlin · Android · Offline</text>
+
+  <circle cx="44" cy="151" r="4" fill="#F5F0E7"/>
+  <text x="60" y="155" fill="#F5F0E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">HARDWARE</text>
+  <text x="150" y="155" fill="#D4D4D8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">ESP32 · Firebase · JS / Git</text>
+</svg>

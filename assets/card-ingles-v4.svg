@@ -1,4 +1,4 @@
-<svg width="412" height="164" viewBox="0 0 412 164" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="App de inglés en curso">
+<svg width="412" height="184" viewBox="0 0 412 184" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="App de inglés en curso">
   <style>
     @keyframes ingPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
     @keyframes ingWaveA { 0%, 100% { transform: scaleY(0.45); } 50% { transform: scaleY(1); } }
@@ -11,8 +11,8 @@
     }
   </style>
   <defs>
-    <clipPath id="ingClip"><polygon points="0,0 396,0 412,16 412,164 0,164"/></clipPath>
-    <linearGradient id="ingZone" x1="255" y1="0" x2="412" y2="164" gradientUnits="userSpaceOnUse">
+    <clipPath id="ingClip"><polygon points="0,0 396,0 412,16 412,184 0,184"/></clipPath>
+    <linearGradient id="ingZone" x1="255" y1="0" x2="412" y2="184" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#4A0918"/>
       <stop offset="100%" stop-color="#190409"/>
     </linearGradient>
@@ -23,26 +23,25 @@
   </defs>
 
   <g clip-path="url(#ingClip)">
-    <rect width="412" height="164" fill="#0E0F14"/>
-    <polygon points="282,0 412,0 412,164 258,164" fill="url(#ingZone)"/>
-    <line x1="282" y1="0" x2="258" y2="164" stroke="#FF1E42" stroke-width="1.6" stroke-opacity="0.7"/>
-    <rect x="0" y="0" width="8" height="164" fill="#FF1E42" filter="url(#ingGlow)"/>
+    <rect width="412" height="184" fill="#0E0F14"/>
+    <polygon points="282,0 412,0 412,184 258,184" fill="url(#ingZone)"/>
+    <line x1="282" y1="0" x2="258" y2="184" stroke="#FF1E42" stroke-width="1.6" stroke-opacity="0.7"/>
+    <rect x="0" y="0" width="8" height="184" fill="#FF1E42" filter="url(#ingGlow)"/>
   </g>
-  <polygon points="0.75,0.75 396,0.75 411.25,16 411.25,163.25 0.75,163.25" fill="none" stroke="#2D2E38" stroke-width="1.5"/>
+  <polygon points="0.75,0.75 396,0.75 411.25,16 411.25,183.25 0.75,183.25" fill="none" stroke="#2D2E38" stroke-width="1.5"/>
 
-  <circle cx="28" cy="30" r="3.5" fill="#00E3FD" filter="url(#ingGlow)" class="ing-dot"/>
-  <text x="40" y="34" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">EN CURSO · OFFLINE-FIRST</text>
+  <circle cx="28" cy="34" r="3.5" fill="#00E3FD" filter="url(#ingGlow)" class="ing-dot"/>
+  <text x="40" y="38" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">EN CURSO · OFFLINE-FIRST</text>
 
-  <text x="24" y="66" fill="#F5F0E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">App de inglés</text>
-  <text x="24" y="96" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+  <text x="24" y="72" fill="#F5F0E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" font-weight="700">App de inglés</text>
+  <text x="24" y="104" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
     <tspan x="24" dy="0">Práctica diaria sin conexión</tspan>
     <tspan x="24" dy="19">pensada para Android.</tspan>
   </text>
 
-  <text x="24" y="142" fill="#FFB3B2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Kotlin · Android · Voz local</text>
+  <text x="24" y="158" fill="#FFB3B2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Kotlin · Android · Voz local</text>
 
-  <!-- Esquemático de voz offline sin barras falsas de porcentaje -->
-  <g transform="translate(292, 42)">
+  <g transform="translate(292, 52)">
     <rect x="0" y="0" width="96" height="80" rx="7" fill="#07070B" stroke="#2F303D" stroke-width="1.4"/>
     <rect x="18" y="36" width="5" height="14" rx="2.5" fill="#FF1E42" class="iw-a"/>
     <rect x="29" y="28" width="5" height="30" rx="2.5" fill="#00E3FD" filter="url(#ingGlow)" class="iw-b"/>

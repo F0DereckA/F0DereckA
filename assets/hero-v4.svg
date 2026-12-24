@@ -57,19 +57,15 @@
 
   <g clip-path="url(#heroFrame)">
     <rect width="840" height="308" fill="#0A0B0F"/>
-
-    <!-- Ala carmesí desplazada a x=556..490 para dar >60px de aire limpio tras todo el texto -->
     <polygon points="556,0 840,0 840,308 490,308" fill="url(#crimsonWing)"/>
     <line x1="556" y1="0" x2="490" y2="308" stroke="#FF1E42" stroke-width="2.5" filter="url(#glowRed)"/>
-
     <circle cx="688" cy="148" r="172" fill="url(#coilAura)"/>
 
-    <!-- Lomo izquierdo sólido -->
     <rect x="0" y="18" width="7" height="240" fill="#FF1E42" filter="url(#glowRed)"/>
     <rect x="0" y="18" width="7" height="46" fill="#00E3FD" filter="url(#glowCyan)"/>
 
-    <circle cx="38" cy="34" r="4" fill="#00E3FD" filter="url(#glowCyan)"/>
-    <text x="52" y="38" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
+    <circle cx="38" cy="38" r="4" fill="#00E3FD" filter="url(#glowCyan)"/>
+    <text x="52" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">
       <tspan fill="#00E3FD" font-weight="700">@F0DereckA</tspan>
       <tspan fill="#52525B"> · </tspan>
       <tspan fill="#A1A1AA">Software, Android &amp; Hardware</tspan>
@@ -96,7 +92,6 @@
     Si funciona a medias, se rehace.
   </text>
 
-  <!-- EL AS EN LA BOBINA (CENTRADO LIMPIO EN 688,148) -->
   <g transform="translate(688, 148)">
     <circle cx="0" cy="0" r="100" fill="#090609" stroke="#3E0815" stroke-width="2"/>
     <g class="hc-cw" filter="url(#glowRed)">
@@ -122,7 +117,6 @@
       <rect x="-24" y="-34" width="48" height="68" rx="4" fill="none" stroke="#F5F0E7" stroke-opacity="0.14" stroke-width="1"/>
       <text x="-18" y="-19" fill="#F5F0E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800">A</text>
       <text x="18" y="29" text-anchor="end" fill="#F5F0E7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="800">A</text>
-
       <path d="M 0,13 C -12,4 -14,-7 -7,-11 C -3,-13 0,-9 0,-6 C 0,-9 3,-13 7,-11 C 14,-7 12,4 0,13 Z"
             fill="#FF1E42" filter="url(#glowRed)" class="hc-heart"/>
     </g>
