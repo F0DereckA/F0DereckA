@@ -10,6 +10,9 @@
       <stop offset="72%" stop-color="#00E5FF"/>
       <stop offset="100%" stop-color="#00E5FF" stop-opacity="0"/>
     </linearGradient>
+    <clipPath id="heroClip">
+      <rect width="900" height="225" rx="12"/>
+    </clipPath>
   </defs>
 
   <style>
@@ -25,16 +28,19 @@
     .wave-drift { animation: waveDrift 7s ease-in-out infinite; }
   </style>
 
-  <rect width="900" height="225" rx="12" fill="#07070A"/>
+  <g clip-path="url(#heroClip)">
+    <rect width="900" height="225" fill="#07070A"/>
+
+    <!-- Ondas burdeos/carmesí abajo -->
+    <path d="M0,175 C210,130 410,215 650,155 C780,122 860,155 940,140 L940,225 L0,225 Z" fill="url(#waveRed)" opacity="0.55" class="wave-drift"/>
+    <path d="M0,192 C240,155 460,222 710,174 C820,154 885,175 940,165 L940,225 L0,225 Z" fill="#FF1E42" opacity="0.18"/>
+
+    <!-- Detalle lateral rojo + cian -->
+    <rect x="0" y="28" width="4.5" height="146" fill="#FF1E42"/>
+    <rect x="0" y="28" width="4.5" height="36" fill="#00E5FF"/>
+  </g>
+
   <rect x="0.75" y="0.75" width="898.5" height="223.5" rx="11.25" stroke="#27272A" stroke-width="1.5"/>
-
-  <!-- Ondas sutiles burdeos/carmesí abajo -->
-  <path d="M0,175 C210,130 410,215 650,155 C780,122 860,155 940,140 L940,225 L0,225 Z" fill="url(#waveRed)" opacity="0.55" class="wave-drift"/>
-  <path d="M0,192 C240,155 460,222 710,174 C820,154 885,175 940,165 L940,225 L0,225 Z" fill="#FF1E42" opacity="0.18"/>
-
-  <!-- Detalle izquierdo rojo + cian -->
-  <rect x="0" y="28" width="4.5" height="146" fill="#FF1E42"/>
-  <rect x="0" y="28" width="4.5" height="36" fill="#00E5FF"/>
 
   <!-- Handle & Título en Marfil -->
   <circle cx="48" cy="48" r="4" fill="#00E5FF" class="pulse-dot"/>

@@ -1,0 +1,9 @@
+<svg width="900" height="96" viewBox="0 0 900 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sobre mí">
+  <rect x="0.75" y="0.75" width="898.5" height="94.5" rx="11.25" fill="#0D0D12" stroke="#27272A" stroke-width="1.5"/>
+  <text x="24" y="38" fill="#F4F4F5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14.5" font-weight="500">
+    Me gusta meterme a entender cómo funcionan las cosas por debajo e ir aprendiendo sobre la marcha.
+  </text>
+  <text x="24" y="65" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400">
+    Voy pasando entre web, móvil y hardware según lo que pida cada proyecto — buscando siempre cosas simples, seguras y útiles.
+  </text>
+</svg>

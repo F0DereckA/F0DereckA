@@ -1,36 +1,28 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Dereck (@F0DereckA)" width="100%" />
+  <img src="./assets/hero-obsidian.svg" alt="Dereck (@F0DereckA) — Aprendo por mi cuenta y me adapto a lo que toque construir." width="100%" />
 </div>
 
 <br/>
 
-Me gusta meterme a entender cómo funcionan las cosas por debajo e ir aprendiendo sobre la marcha.  
-Voy pasando entre web, móvil y hardware según lo que pida cada proyecto — buscando siempre cosas simples, seguras y útiles.
+<div align="center">
+  <img src="./assets/about-obsidian.svg" alt="Me gusta meterme a entender cómo funcionan las cosas por debajo e ir aprendiendo sobre la marcha. Voy pasando entre web, móvil y hardware según lo que pida cada proyecto — buscando siempre cosas simples, seguras y útiles." width="100%" />
+</div>
 
----
+<br/>
 
-### Proyectos
+<div align="center">
+  <a href="https://github.com/F0DereckA/safari-pilar"><img src="./assets/card-safari.svg" alt="safari-pilar: Sistema de ventas y comandas en vivo hecho en Django (Python · Django)" width="274" /></a>
+  <a href="https://github.com/F0DereckA/proyecto-basurero-iot"><img src="./assets/card-iot.svg" alt="proyecto-basurero-iot: App Android conectada a sensor ESP32 y Firebase (Kotlin · ESP32)" width="274" /></a>
+  <img src="./assets/card-ingles.svg" alt="App de inglés (en curso): Práctica diaria sin conexión para Android (Android · Offline)" width="274" />
+</div>
 
-| Proyecto | Qué es | Base |
-| :--- | :--- | :--- |
-| [**`safari-pilar`**](https://github.com/F0DereckA/safari-pilar) | Sistema de ventas y comandas en vivo (`POS` + `KDS`) con 5 roles y reportes. | `Python` · `Django` |
-| [**`proyecto-basurero-iot`**](https://github.com/F0DereckA/proyecto-basurero-iot) | App Android conectada a sensor `ESP32` y base en tiempo real `Firebase`. | `Kotlin` · `ESP32` |
-| **App de inglés** *(en curso)* | Práctica diaria sin conexión para Android. | `Android` · `Offline` |
+<br/>
 
----
+<div align="center">
+  <img src="./assets/stack-obsidian.svg" alt="Uso seguido: Python, Django, Kotlin, ESP32, SQL, JavaScript, Git" width="100%" />
+</div>
 
-### Uso seguido
-
-![Python](https://img.shields.io/badge/Python-09090D?style=flat-square&logo=python&logoColor=00E5FF&labelColor=FF1E42)
-![Django](https://img.shields.io/badge/Django-09090D?style=flat-square&logo=django&logoColor=00E5FF&labelColor=FF1E42)
-![Kotlin](https://img.shields.io/badge/Kotlin-09090D?style=flat-square&logo=kotlin&logoColor=00E5FF&labelColor=FF1E42)
-![Android](https://img.shields.io/badge/Android-09090D?style=flat-square&logo=android&logoColor=00E5FF&labelColor=FF1E42)
-![ESP32](https://img.shields.io/badge/ESP32-09090D?style=flat-square&logo=espressif&logoColor=00E5FF&labelColor=FF1E42)
-![SQL](https://img.shields.io/badge/SQL-09090D?style=flat-square&logo=sqlite&logoColor=00E5FF&labelColor=FF1E42)
-![JavaScript](https://img.shields.io/badge/JavaScript-09090D?style=flat-square&logo=javascript&logoColor=00E5FF&labelColor=FF1E42)
-![Git](https://img.shields.io/badge/Git-09090D?style=flat-square&logo=git&logoColor=00E5FF&labelColor=FF1E42)
-
----
+<br/>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/F0DereckA/F0DereckA/output/github-contribution-grid-snake-dark.svg" alt="Contribuciones" width="100%" />
