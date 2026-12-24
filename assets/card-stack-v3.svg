@@ -1,0 +1,50 @@
+<svg width="412" height="164" viewBox="0 0 412 164" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Herramientas habituales: Python, Django, Kotlin, ESP32, SQL, JS y Git">
+  <defs>
+    <clipPath id="stClip"><polygon points="0,0 396,0 412,16 412,164 0,164"/></clipPath>
+    <linearGradient id="stCrimson" x1="0" y1="0" x2="412" y2="164" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3E0814"/>
+      <stop offset="60%" stop-color="#19080E"/>
+      <stop offset="100%" stop-color="#0D0E12"/>
+    </linearGradient>
+    <filter id="stGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#stClip)">
+    <rect width="412" height="164" fill="url(#stCrimson)"/>
+    <rect x="0" y="0" width="8" height="164" fill="#FF1E42" filter="url(#stGlow)"/>
+  </g>
+  <polygon points="0.75,0.75 396,0.75 411.25,16 411.25,163.25 0.75,163.25" fill="none" stroke="#2D2E38" stroke-width="1.5"/>
+
+  <text x="26" y="34" fill="#FFB3B2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">HERRAMIENTAS BASE</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="600" text-anchor="middle">
+    <!-- Fila 1 -->
+    <rect x="26" y="52" width="114" height="38" rx="5" fill="#0D0E14" stroke="#3D1A23" stroke-width="1.3"/>
+    <rect x="26" y="59" width="4" height="24" fill="#FF1E42"/>
+    <text x="85" y="76" fill="#F5F0E7">Python</text>
+
+    <rect x="150" y="52" width="114" height="38" rx="5" fill="#0D0E14" stroke="#183640" stroke-width="1.3"/>
+    <rect x="150" y="59" width="4" height="24" fill="#00E3FD"/>
+    <text x="209" y="76" fill="#F5F0E7">Django</text>
+
+    <rect x="274" y="52" width="114" height="38" rx="5" fill="#0D0E14" stroke="#3D1A23" stroke-width="1.3"/>
+    <rect x="274" y="59" width="4" height="24" fill="#FF1E42"/>
+    <text x="333" y="76" fill="#F5F0E7">Kotlin</text>
+
+    <!-- Fila 2 -->
+    <rect x="26" y="102" width="114" height="38" rx="5" fill="#0D0E14" stroke="#183640" stroke-width="1.3"/>
+    <rect x="26" y="109" width="4" height="24" fill="#00E3FD"/>
+    <text x="85" y="126" fill="#F5F0E7">ESP32</text>
+
+    <rect x="150" y="102" width="114" height="38" rx="5" fill="#0D0E14" stroke="#3D1A23" stroke-width="1.3"/>
+    <rect x="150" y="109" width="4" height="24" fill="#FF1E42"/>
+    <text x="209" y="126" fill="#F5F0E7">SQL</text>
+
+    <rect x="274" y="102" width="114" height="38" rx="5" fill="#0D0E14" stroke="#183640" stroke-width="1.3"/>
+    <rect x="274" y="109" width="4" height="24" fill="#00E3FD"/>
+    <text x="333" y="126" fill="#F5F0E7">JS · Git</text>
+  </g>
+</svg>

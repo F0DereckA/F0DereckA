@@ -1,0 +1,68 @@
+<svg width="412" height="204" viewBox="0 0 412 204" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="safari-pilar: Sistema de ventas y cocina en Django">
+  <style>
+    @keyframes kdsStepA { 0%, 30% { opacity: 1; } 36%, 100% { opacity: 0.3; } }
+    @keyframes kdsStepB { 0%, 30% { opacity: 0.3; } 36%, 66% { opacity: 1; } 72%, 100% { opacity: 0.3; } }
+    @keyframes kdsStepC { 0%, 66% { opacity: 0.3; } 72%, 95% { opacity: 1; } 100% { opacity: 0.3; } }
+    .kds-1 { animation: kdsStepA 3.2s ease-in-out infinite; }
+    .kds-2 { animation: kdsStepB 3.2s ease-in-out infinite; }
+    .kds-3 { animation: kdsStepC 3.2s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .kds-1, .kds-2, .kds-3 { animation: none; }
+    }
+  </style>
+  <defs>
+    <clipPath id="sp1Clip"><polygon points="0,0 396,0 412,16 412,204 0,204"/></clipPath>
+    <linearGradient id="sp1Zone" x1="255" y1="0" x2="412" y2="204" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5B0C1C"/>
+      <stop offset="100%" stop-color="#1E050B"/>
+    </linearGradient>
+    <filter id="sp1Glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#sp1Clip)">
+    <!-- Izquierda obsidiana sólida para contraste perfecto; derecha carmesí estructural (~32%) -->
+    <rect width="412" height="204" fill="#0E0F14"/>
+    <polygon points="274,0 412,0 412,204 248,204" fill="url(#sp1Zone)"/>
+    <line x1="274" y1="0" x2="248" y2="204" stroke="#FF1E42" stroke-width="1.6" stroke-opacity="0.7"/>
+    <rect x="0" y="0" width="8" height="204" fill="#FF1E42" filter="url(#sp1Glow)"/>
+  </g>
+  <polygon points="0.75,0.75 396,0.75 411.25,16 411.25,203.25 0.75,203.25" fill="none" stroke="#2D2E38" stroke-width="1.5"/>
+
+  <text x="24" y="34" fill="#FFB3B2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">PRODUCCIÓN · DJANGO</text>
+  <text x="24" y="68" fill="#F5F0E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700">safari-pilar</text>
+  <text x="24" y="102" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5">
+    <tspan x="24" dy="0">Sistema real de ventas y cocina</tspan>
+    <tspan x="24" dy="19">sincronizado en tiempo real.</tspan>
+  </text>
+
+  <circle cx="28" cy="174" r="3.5" fill="#FF1E42" filter="url(#sp1Glow)"/>
+  <text x="39" y="178" fill="#00E3FD" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600">Python · Django · SQL</text>
+
+  <!-- Mini pantalla POS/KDS -->
+  <g transform="translate(284, 36)">
+    <rect x="0" y="0" width="108" height="132" rx="7" fill="#07070B" stroke="#2F303D" stroke-width="1.4"/>
+    <rect x="1" y="1" width="106" height="22" rx="6" fill="#13141B"/>
+    <circle cx="13" cy="12" r="2.6" fill="#FF1E42"/>
+    <circle cx="23" cy="12" r="2.6" fill="#00E3FD"/>
+    <text x="34" y="16" fill="#A1A1AA" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">POS/KDS</text>
+
+    <g class="kds-1">
+      <rect x="10" y="34" width="88" height="24" rx="4" fill="#260A12" stroke="#FF1E42" stroke-width="1.3"/>
+      <rect x="17" y="43" width="44" height="5" rx="2" fill="#F5F0E7"/>
+      <circle cx="84" cy="46" r="3.2" fill="#FF1E42" filter="url(#sp1Glow)"/>
+    </g>
+    <g class="kds-2">
+      <rect x="10" y="65" width="88" height="24" rx="4" fill="#0A1F28" stroke="#00E3FD" stroke-width="1.3"/>
+      <rect x="17" y="74" width="52" height="5" rx="2" fill="#F5F0E7"/>
+      <circle cx="84" cy="77" r="3.2" fill="#00E3FD" filter="url(#sp1Glow)"/>
+    </g>
+    <g class="kds-3">
+      <rect x="10" y="96" width="88" height="24" rx="4" fill="#260A12" stroke="#FF1E42" stroke-width="1.3"/>
+      <rect x="17" y="105" width="38" height="5" rx="2" fill="#F5F0E7"/>
+      <circle cx="84" cy="108" r="3.2" fill="#00E3FD" filter="url(#sp1Glow)"/>
+    </g>
+  </g>
+</svg>
